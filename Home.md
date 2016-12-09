@@ -2,14 +2,14 @@ Welcome to the JWEBSECTION wiki!
 ================================
 
 
-JWEBSECTION  is  about  JDollarSharp  and  J2ee1.0  Programming Language  based on  java/j2ee.
+JWEBSECTION  is  about  WEBSharp  and  J2ee1.0  Programming Language  based on  java/j2ee.
 
 
-A)J2ee1.0 Programming Langauage
+A) J2ee1.0 Programming Langauage
 =================================
-J2EE1.0 is designed by wilmix jemin j at year 2016 in JDollar P.L.
+J2EE1.0 is designed by wilmix jemin j at year 2016 in WEB P.L.
 
-JDollarsharp is part of JWEB section.
+WEBsharp is part of JWEB section.
 
 J2EE1.0 is focused on cloud-computing with JAVA3.0 platform.
 
@@ -19,15 +19,17 @@ J2ee1.0 is published in Github code is VERSION 1
 
 and it will work only in windows.
 
-b)JDollarSHARP Programming Language
- =================================== 
 
-JDollarsharp is invented in JDollar and here we use JAVA runtime.
 
-JDollarsharp is part of JWEB section.
+b) WEBSHARP Programming Language
+ ======================================= 
 
-JDollarSHARP is published in Github code is VERSION 1
+WEBsharp is invented in JAS and here we use JAVA runtime.
 
-and it will work only in GALAXYOS.
+WEBsharp is part of JWEB section.
+
+WEBSHARP is published in Github code is VERSION 1
+
+
 
 and further it can be deployed in cloud servers.
